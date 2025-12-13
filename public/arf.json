@@ -3774,7 +3774,13 @@
         "name": "Vessel Finder",
         "type": "url",
         "url": "https://www.vesselfinder.com/"
-      }]
+    },
+	{
+       "name": "Global Fishing Watch Vessel Tracking",
+       "type": "url",
+       "url": "https://globalfishingwatch.org"
+    }
+	  ]
     },
     {
       "name": "Railway Records",
